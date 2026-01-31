@@ -1,0 +1,30 @@
+.app {
+  height: 100vh;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  background-color: white;
+}
+
+.card {
+  width: 600px;
+  height: 350px;
+  border-radius: 25px;
+  background: linear-gradient(135deg, #ff9a76, #a8265b);
+  display: flex;
+  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+}
+
+.card h1 {
+  margin: 0;
+  font-size: 48px;
+  color: #2c3e50;
+}
+
+.card p {
+  margin-top: 12px;
+  font-size: 20px;
+  color: #2c3e50;
+}

@@ -1,0 +1,28 @@
+/* Reset */
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Full-page aesthetic background */
+body {
+  min-height: 100vh;
+  font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+
+  /* Elegant soft gradient */
+  background: linear-gradient(
+    135deg,
+    #fff1eb,
+    #ace0f9
+  );
+
+  /* Center alignment support */
+  display: flex;
+  justify-content: center;
+  align-items: center;
+
+  /* Smooth text */
+  -webkit-font-smoothing: antialiased;
+  -moz-osx-font-smoothing: grayscale;
+}
